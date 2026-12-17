@@ -101,17 +101,22 @@
   @media (max-width:760px){
     .mnav{gap:2px;font-size:.95rem;padding:4px 5px}
     .mnav a{padding:7px 11px}
-    .brand-name{font-size:1.14rem}
-    .brand-sub{font-size:.79rem}
+    .brand-name{font-size:1.16rem}
+    .brand-sub{font-size:.82rem}
   }
-  @media (max-width:560px){
-    .mnav{background:none;border:0;padding:0;gap:12px;font-size:.92rem}
-    .mnav a{min-height:38px;padding:6px 0}
+  @media (max-width:600px){
+    .mnav{background:none;border:0;padding:0;gap:12px;font-size:.88rem}
+    .mnav a{min-height:40px;padding:6px 0}
     .brand-name{font-size:1.1rem}
     .brand-sub{font-size:.76rem}
   }
-  @media (max-width:430px){ .mnav a[href="#channels"]{display:none} }
-  @media (max-width:360px){ .mnav a:last-child{display:none} }
+  /* 휴대폰: 로고·부제를 첫 줄에, 메뉴를 둘째 줄에 두어 글자가 잘리지 않게 합니다 */
+  @media (max-width:480px){
+    .mast-inner{flex-wrap:wrap;min-height:0;padding:9px 0 7px;row-gap:3px}
+    .mnav{order:2;width:100%;justify-content:flex-start;gap:18px;font-size:.9rem}
+    .mnav a{min-height:34px}
+    [id]{scroll-margin-top:104px}
+  }
 
   /* ===== 표지 ===== */
   .cover{position:relative;overflow:hidden;border-bottom:1px solid var(--rule)}
