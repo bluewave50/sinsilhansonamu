@@ -12,7 +12,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>신실한 소나무 쉬운 AI·일상·돌봄 매거진</title>
-<meta name="description" content="처음 쓰는 AI, 부모님 병원 동행, 집안 안전과 건강검진, 챙길 수 있는 복지까지 — 어렵지 않은 말로 순서를 정리한 신실한 소나무 매거진입니다. 글을 읽고, 글 아래 안내를 따라 함께 쓰기 좋은 자료를 확인하실 수 있습니다.">
+<meta name="description" content="처음 쓰는 AI, 부모님 병원 동행, 집안 안전과 건강검진, 챙길 수 있는 복지까지 — 어렵지 않은 말로 순서를 정리한 신실한 소나무 매거진입니다.">
 <meta name="theme-color" content="#1D3F2E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -400,18 +400,11 @@
   }
   .chan-ico svg{width:20px;height:20px}
   .chan-top h3{font-size:1.06rem;font-weight:700;color:var(--blue-deep);letter-spacing:-0.005em;line-height:1.45}
-  .chan-handle{font-size:.9rem;color:var(--ink-3);margin-top:3px}
   .chan p.about{font-size:1rem;color:var(--ink-2);line-height:1.86;margin-top:14px}
   .chan-foot{
     margin-top:auto;padding-top:14px;border-top:1px solid var(--rule-2);
-    display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;
+    display:flex;align-items:center;justify-content:flex-end;gap:10px;flex-wrap:wrap;
   }
-  .pill{
-    display:inline-flex;align-items:center;gap:6px;
-    font-size:.82rem;font-weight:700;color:var(--ink-3);
-    background:var(--paper-2);border:1px solid var(--rule);padding:4px 10px;border-radius:2px;
-  }
-  .pill i{width:6px;height:6px;border-radius:50%;background:#C6952F;display:block}
   .chan-link{
     display:inline-flex;align-items:center;gap:5px;
     color:var(--blue);font-size:.93rem;font-weight:700;min-height:44px;
@@ -621,6 +614,25 @@
   .post[data-cat="care"]{--cat:var(--care);--cat-soft:var(--care-soft)}
   .post[data-cat="benefit"]{--cat:var(--benefit);--cat-soft:var(--benefit-soft)}
   .cover::before{background:radial-gradient(120% 80% at 80% 0%, #E9F0E2 0%, #FAF7EF 62%)}
+
+  /* ===== 글 복사 · 드래그 방지 (2026-12-20) ===== */
+  body, #posts, #posts-grid, .post, .post-head, .post-title, .post-sum, .post-foot,
+  .reader, .reader-panel, .reader-body, .reader-head, .reader-title, .reader-meta,
+  .reader-lede, .reader-body p, .reader-body li, .reader-body h3, .cta,
+  footer, .sec-title, .sec-lead, .prin, .chan{
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    -webkit-touch-callout: none;
+  }
+  input, textarea, select, [contenteditable="true"], [contenteditable=""]{
+    -webkit-user-select: text;
+    -moz-user-select: text;
+    -ms-user-select: text;
+    user-select: text;
+    -webkit-touch-callout: default;
+  }
 </style>
 </head>
 <body>
@@ -677,7 +689,7 @@
         <p class="sec-kicker">이번 호</p>
         <h2 class="sec-title">이번 주에 하나씩 해 보면 좋은 여섯 편</h2>
         <p class="sec-lead">
-          제목을 누르시면 글이 크게 열립니다. 글마다 맨 아래에 그 글과 함께 쓰기 좋은 자료를 확인하실 수 있는 안내가 붙어 있습니다.
+          제목을 누르시면 글이 크게 열립니다.
         </p>
       </div>
 
@@ -883,7 +895,7 @@
         <p class="sec-kicker">채널 안내</p>
         <h2 class="sec-title">신실한 소나무를 만나는 곳</h2>
         <p class="sec-lead">
-          영상으로 짧게, 글로 천천히. 지금은 채널을 차례로 여는 중이라 아래 표시된 곳부터 연결됩니다.
+          영상으로 짧게, 글로 천천히. 유튜브와 티스토리에서도 만나실 수 있습니다.
         </p>
       </div>
       <div class="chan-grid">
@@ -893,16 +905,14 @@
               <svg viewBox="0 0 24 24" fill="none"><rect x="2.5" y="5.5" width="19" height="13" rx="4" stroke="currentColor" stroke-width="1.7"/><path d="M10.4 9.4l4.8 2.6-4.8 2.6V9.4z" fill="currentColor"/></svg>
             </div>
             <div>
-              <h3>유튜브 쇼츠</h3>
-              <p class="chan-handle">신실한소나무</p>
+              <h3>유튜브</h3>
             </div>
           </div>
-          <p class="about">1분 남짓한 영상으로 글의 요점만 짚어 드립니다. 영상 설명란에서 이 매거진으로 이어집니다.</p>
+          <p class="about">1분 남짓한 영상으로 글의 요점만 짚어 드립니다.</p>
           <div class="chan-foot">
-            <span class="pill"><i></i> 연결 준비 중</span>
-            <button type="button" class="chan-link" data-coming="유튜브 채널 주소를 연결하고 있습니다. 준비되면 이 자리에서 열립니다.">채널 보기
+            <a class="chan-link" href="https://www.youtube.com/@신실한소나무" target="_blank" rel="noopener noreferrer">채널 보기
               <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5l7-7M6 4.5h5.5V10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </button>
+            </a>
           </div>
         </article>
 
@@ -912,16 +922,14 @@
               <svg viewBox="0 0 24 24" fill="none"><path d="M4 6.8A2.8 2.8 0 016.8 4h10.4A2.8 2.8 0 0120 6.8v10.4A2.8 2.8 0 0117.2 20H6.8A2.8 2.8 0 014 17.2V6.8Z" stroke="currentColor" stroke-width="1.7"/><path d="M7.5 9.5v5M12 8.5v7M16.5 11v3.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
             </div>
             <div>
-              <h3>티스토리 블로그</h3>
-              <p class="chan-handle">신실한소나무</p>
+              <h3>티스토리</h3>
             </div>
           </div>
-          <p class="about">티스토리에도 신실한 소나무의 글을 차례로 올릴 예정입니다. 블로그가 문을 열면 이 자리에서 바로 이어집니다.</p>
+          <p class="about">티스토리에도 글을 차례로 올립니다.</p>
           <div class="chan-foot">
-            <span class="pill"><i></i> 준비 중</span>
-            <button type="button" class="chan-link" data-coming="티스토리 블로그 주소를 연결하고 있습니다. 준비되면 이 자리에서 열립니다.">블로그 보기
+            <a class="chan-link" href="https://sinsilhansonamu.tistory.com/" target="_blank" rel="noopener noreferrer">블로그 보기
               <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5l7-7M6 4.5h5.5V10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </button>
+            </a>
           </div>
         </article>
       </div>
@@ -949,7 +957,7 @@
           신실한 소나무는 처음 쓰는 AI와 부모님 돌봄, 집안 안전과 건강검진, 생활 속 복지를 어렵지 않은 말로 정리하는 곳입니다.
         </p>
         <p class="foot-notice">
-          이 매거진에서는 물건을 직접 팔거나 결제를 받지 않습니다. 글 아래 안내는 자료를 확인하실 수 있는 판매처(신실한소나무)로 이어지는 자리이며, 지금은 연결을 준비하고 있습니다.
+          이 매거진에서는 물건을 직접 팔거나 결제를 받지 않습니다.
         </p>
       </div>
       <nav class="foot-nav" aria-label="바닥글 메뉴">
@@ -1076,17 +1084,21 @@
     });
 
     out += '<div class="reader-rule"></div>';
-    out += '<div class="cta">';
-    out += '<span class="cta-tag">함께 보기</span>';
-    out += '<p class="cta-title">이 글과 함께 쓰기 좋은 자료</p>';
-    out += '<p class="cta-sub">판매처: 신실한소나무</p>';
-    out += '<p class="cta-product">상품 예시: ' + esc(a.product) + '</p>';
-    out += '<button type="button" class="cta-go" data-coming="자료 판매처 연결을 준비하고 있습니다. 준비되면 이 자리에서 바로 열립니다.">';
-    out += '<span>판매처에서 자료 보기</span>';
-    out += '<svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h10M9 4.5 12.5 8 9 11.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>';
-    out += '</button>';
-    out += '<p class="cta-note">이 매거진은 자료를 직접 팔지 않습니다. 위 단추를 누르면 자료를 확인하실 수 있는 판매처로 이어집니다. 연결 주소는 준비 중입니다.</p>';
-    out += '</div>';
+    /* 자료 판매처 연결 주소(a.url)가 있는 글에만 자료 안내 상자를 그린다 (2026-12-20) */
+    if(typeof a.url === 'string' && /^https?:\/\//.test(a.url)){
+      out += '<div class="cta">';
+      out += '<span class="cta-tag">함께 보기</span>';
+      out += '<p class="cta-title">이 글과 함께 쓰기 좋은 자료</p>';
+      if(a.product){
+        out += '<p class="cta-product">상품 예시: ' + esc(a.product) + '</p>';
+      }
+      out += '<a class="cta-go" href="' + esc(a.url).replace(/"/g, '%22') + '" target="_blank" rel="noopener noreferrer">';
+      out += '<span>판매처에서 자료 보기</span>';
+      out += '<svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h10M9 4.5 12.5 8 9 11.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+      out += '</a>';
+      out += '<p class="cta-note">이 매거진은 자료를 직접 팔지 않습니다. 위 단추를 누르면 자료를 확인하실 수 있는 판매처로 이어집니다.</p>';
+      out += '</div>';
+    }
     out += '<div class="reader-end"><button type="button" data-close-reader>글 목록으로 돌아가기</button></div>';
     return out;
   }
@@ -1130,7 +1142,7 @@
 
   document.addEventListener('click', function(e){
     var openBtn = e.target.closest ? e.target.closest('[data-id]') : null;
-    if(openBtn && !e.target.closest('[data-coming]') && !e.target.closest('[data-close-reader]')){
+    if(openBtn && !e.target.closest('[data-close-reader]')){
       if(openBtn.classList.contains('post-open') || openBtn.classList.contains('post')){
         e.preventDefault();
         openArticle(openBtn.getAttribute('data-id'));
@@ -1144,12 +1156,6 @@
       e.preventDefault(); requestClose(); return;
     }
     if(e.target === readerBack){ e.preventDefault(); requestClose(); return; }
-
-    var coming = e.target.closest ? e.target.closest('[data-coming]') : null;
-    if(coming){
-      e.preventDefault();
-      toast(coming.getAttribute('data-coming'));
-    }
   });
 
   document.addEventListener('keydown', function(e){
@@ -1183,6 +1189,45 @@
     }, { rootMargin:'0px 0px -6% 0px', threshold:0.06 });
     targets.forEach(function(el){ io.observe(el); });
   }
+})();
+</script>
+
+<script>
+/* ===== 글 복사 · 드래그 · 우클릭 방지 (2026-12-20) =====
+   글 영역의 드래그 선택, 복사/잘라내기/붙여넣기, 우클릭 메뉴, 단축키(Ctrl/Cmd+C·X·V·A)를 막습니다.
+   입력창(input·textarea·select·contenteditable)은 예외로 두어 방해하지 않습니다.
+   버튼 클릭·읽기 화면 열기/닫기·스크롤·필터·링크 이동·검색 엔진·GA4에는 영향을 주지 않습니다. */
+(function(){
+  'use strict';
+
+  function isEditable(el){
+    if(!el || el.nodeType !== 1) return false;
+    var tag = (el.tagName || '').toLowerCase();
+    if(tag === 'input' || tag === 'textarea' || tag === 'select') return true;
+    if(el.isContentEditable) return true;
+    return !!(el.closest && el.closest('input, textarea, select, [contenteditable="true"], [contenteditable=""]'));
+  }
+
+  function block(e){
+    if(isEditable(e.target)) return;
+    e.preventDefault();
+  }
+
+  document.addEventListener('copy', block, true);
+  document.addEventListener('cut', block, true);
+  document.addEventListener('paste', block, true);
+  document.addEventListener('selectstart', block, true);
+  document.addEventListener('contextmenu', block, true);
+  document.addEventListener('dragstart', block, true);
+
+  document.addEventListener('keydown', function(e){
+    if(!(e.ctrlKey || e.metaKey) || e.altKey) return;
+    if(isEditable(e.target)) return;
+    var k = (e.key || '').toLowerCase();
+    if(k === 'c' || k === 'x' || k === 'v' || k === 'a'){
+      e.preventDefault();
+    }
+  }, true);
 })();
 </script>
 </body>
