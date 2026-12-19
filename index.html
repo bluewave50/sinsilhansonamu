@@ -161,23 +161,6 @@
   }
   @media (min-width:860px){ .cover-lede{font-size:1.12rem} }
 
-  /* 테마 안내 */
-  .themes{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
-  .theme{
-    display:inline-flex;align-items:center;gap:8px;
-    border:1px solid var(--rule);background:var(--white);
-    border-radius:3px;padding:9px 14px;min-height:44px;
-    font-size:.97rem;color:var(--ink-2);transition:border-color .18s ease,color .18s ease;
-  }
-  .theme .dot{width:7px;height:7px;border-radius:50%;background:var(--ink-3);flex:none}
-  .theme small{font-size:.82rem;color:var(--ink-3);letter-spacing:.02em}
-  .theme:hover{border-color:var(--blue);color:var(--blue-deep)}
-  .theme[aria-current="true"]{
-    background:var(--blue-deep);border-color:var(--blue-deep);color:#fff;
-  }
-  .theme[aria-current="true"] .dot{background:#8FC0E8}
-  .theme[aria-current="true"] small{color:#BBD2E6}
-
   /* ===== 구역 공통 ===== */
   section.block{padding:46px 0}
   @media (min-width:860px){ section.block{padding:70px 0} }
@@ -404,7 +387,7 @@
 
   /* ===== 채널 ===== */
   .chan-grid{display:grid;grid-template-columns:1fr;gap:16px;margin-top:26px}
-  @media (min-width:820px){ .chan-grid{grid-template-columns:repeat(3,1fr);gap:20px} }
+  @media (min-width:820px){ .chan-grid{grid-template-columns:repeat(2,1fr);gap:20px} }
   .chan{
     background:var(--white);border:1px solid var(--rule);border-radius:3px;
     padding:20px 20px 16px;display:flex;flex-direction:column;
@@ -638,7 +621,6 @@
   .post[data-cat="care"]{--cat:var(--care);--cat-soft:var(--care-soft)}
   .post[data-cat="benefit"]{--cat:var(--benefit);--cat-soft:var(--benefit-soft)}
   .cover::before{background:radial-gradient(120% 80% at 80% 0%, #E9F0E2 0%, #FAF7EF 62%)}
-  .theme[aria-current="true"] .dot{background:#9EC9A8}
 </style>
 </head>
 <body>
@@ -676,7 +658,7 @@
         <span>읽을거리 여섯 편</span>
       </div>
 
-      <p class="cover-kicker">신실한 소나무 매거진 · 세 가지 테마 중 신실한 소나무</p>
+      <p class="cover-kicker">신실한 소나무 매거진</p>
       <h1 class="cover-title">
         어렵게 시작하지 않아도<br>
         되는 <em>AI와 돌봄</em>
@@ -685,20 +667,6 @@
         처음 쓰는 AI, 부모님 병원 동행, 집안 안전과 건강검진, 그리고 챙기면 좋은 복지까지. 오늘 하나만 해 보셔도 되는 이야기로 적었습니다. 전문 용어는 바로 아래에 풀어 썼습니다.
       </p>
 
-      <div class="themes" aria-label="세 매거진 안내">
-        <a class="theme" href="https://bluewave50.github.io/paranmulgyeol/">
-          <span class="dot" aria-hidden="true"></span>
-          파란 물결 <small>여행·지역행사</small>
-        </a>
-        <a class="theme" href="https://bluewave50.github.io/pureunpado/">
-          <span class="dot" aria-hidden="true"></span>
-          푸른 파도 <small>부동산·실무·복지</small>
-        </a>
-        <span class="theme" aria-current="true">
-          <span class="dot" aria-hidden="true"></span>
-          신실한 소나무 <small>쉬운 AI·돌봄·건강 · 지금 보시는 편</small>
-        </span>
-      </div>
     </div>
   </section>
 
@@ -884,7 +852,7 @@
         <p class="sec-kicker">매거진 소개</p>
         <h2 class="sec-title">글을 쓰며 지키는 세 가지</h2>
         <p class="sec-lead">
-          신실한 소나무는 세 가지 테마 가운데 쉬운 AI·일상·돌봄 편을 맡은 편입니다.
+          신실한 소나무는 처음 쓰는 AI와 부모님 돌봄, 집안 안전과 건강검진, 생활 속 복지를 어렵지 않은 말로 정리하는 매거진입니다.
           글은 확인한 것과 확인하지 못한 것을 나눠 적고, 실제로 도움이 되는 순서로 정리합니다.
         </p>
       </div>
@@ -944,38 +912,16 @@
               <svg viewBox="0 0 24 24" fill="none"><path d="M4 6.8A2.8 2.8 0 016.8 4h10.4A2.8 2.8 0 0120 6.8v10.4A2.8 2.8 0 0117.2 20H6.8A2.8 2.8 0 014 17.2V6.8Z" stroke="currentColor" stroke-width="1.7"/><path d="M7.5 9.5v5M12 8.5v7M16.5 11v3.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
             </div>
             <div>
-              <h3>티스토리 팀블로그</h3>
-              <p class="chan-handle">세 편의 매거진이 한곳에</p>
+              <h3>티스토리 블로그</h3>
+              <p class="chan-handle">신실한소나무</p>
             </div>
           </div>
-          <p class="about">세 편을 한 계정의 팀블로그로 이어 갑니다. 첫 편이 먼저 문을 열고, 이 편은 그다음에 함께합니다.</p>
+          <p class="about">티스토리에도 신실한 소나무의 글을 차례로 올릴 예정입니다. 블로그가 문을 열면 이 자리에서 바로 이어집니다.</p>
           <div class="chan-foot">
             <span class="pill"><i></i> 준비 중</span>
-            <button type="button" class="chan-link" data-coming="티스토리 팀블로그 주소를 연결하고 있습니다. 준비되면 이 자리에서 열립니다.">블로그 보기
+            <button type="button" class="chan-link" data-coming="티스토리 블로그 주소를 연결하고 있습니다. 준비되면 이 자리에서 열립니다.">블로그 보기
               <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5l7-7M6 4.5h5.5V10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </button>
-          </div>
-        </article>
-
-        <article class="chan">
-          <div class="chan-top">
-            <div class="chan-ico" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none"><path d="M5 5.5h14M5 12h14M5 18.5h8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="18.5" cy="18.5" r="2" stroke="currentColor" stroke-width="1.5"/></svg>
-            </div>
-            <div>
-              <h3>자매 매거진 2곳</h3>
-              <p class="chan-handle">파란 물결 / 푸른 파도</p>
-            </div>
-          </div>
-          <p class="about">테마마다 매거진을 따로 두어 이야기가 섞이지 않게 운영합니다. 아래 두 곳에서 바로 이동하실 수 있습니다.</p>
-          <div class="chan-foot">
-            <span class="pill"><i></i> 지금 열림</span>
-            <a class="chan-link" href="https://bluewave50.github.io/paranmulgyeol/">파란 물결 (여행·지역행사)
-              <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5l7-7M6 4.5h5.5V10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </a>
-            <a class="chan-link" href="https://bluewave50.github.io/pureunpado/">푸른 파도 (부동산·실무·복지)
-              <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5l7-7M6 4.5h5.5V10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </a>
           </div>
         </article>
       </div>
@@ -1000,7 +946,7 @@
           </span>
         </div>
         <p class="foot-desc">
-          신실한 소나무는 처음 쓰는 AI와 부모님 돌봄, 집안 안전과 건강검진, 생활 속 복지를 어렵지 않은 말로 정리하는 곳입니다. 세 가지 테마 매거진 가운데 이곳은 쉬운 AI·일상·돌봄 편입니다.
+          신실한 소나무는 처음 쓰는 AI와 부모님 돌봄, 집안 안전과 건강검진, 생활 속 복지를 어렵지 않은 말로 정리하는 곳입니다.
         </p>
         <p class="foot-notice">
           이 매거진에서는 물건을 직접 팔거나 결제를 받지 않습니다. 글 아래 안내는 자료를 확인하실 수 있는 판매처(신실한소나무)로 이어지는 자리이며, 지금은 연결을 준비하고 있습니다.
@@ -1010,8 +956,6 @@
         <a href="#posts">이번 호 글</a>
         <a href="#about">매거진 소개</a>
         <a href="#channels">채널 안내</a>
-        <a href="https://bluewave50.github.io/paranmulgyeol/">파란 물결</a>
-        <a href="https://bluewave50.github.io/pureunpado/">푸른 파도</a>
         <a href="#top">맨 위로</a>
       </nav>
     </div>
