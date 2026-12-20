@@ -385,33 +385,6 @@
   .prin h3{font-size:1.08rem;font-weight:700;color:var(--blue-deep);margin:8px 0 8px;letter-spacing:-0.005em}
   .prin p{font-size:1rem;color:var(--ink-2);line-height:1.88}
 
-  /* ===== 채널 ===== */
-  .chan-grid{display:grid;grid-template-columns:1fr;gap:16px;margin-top:26px}
-  @media (min-width:820px){ .chan-grid{grid-template-columns:repeat(2,1fr);gap:20px} }
-  .chan{
-    background:var(--white);border:1px solid var(--rule);border-radius:3px;
-    padding:20px 20px 16px;display:flex;flex-direction:column;
-  }
-  .chan-top{display:flex;align-items:center;gap:11px}
-  .chan-ico{
-    width:38px;height:38px;flex:none;border-radius:3px;
-    display:flex;align-items:center;justify-content:center;
-    background:var(--blue-soft);color:var(--blue);
-  }
-  .chan-ico svg{width:20px;height:20px}
-  .chan-top h3{font-size:1.06rem;font-weight:700;color:var(--blue-deep);letter-spacing:-0.005em;line-height:1.45}
-  .chan p.about{font-size:1rem;color:var(--ink-2);line-height:1.86;margin-top:14px}
-  .chan-foot{
-    margin-top:auto;padding-top:14px;border-top:1px solid var(--rule-2);
-    display:flex;align-items:center;justify-content:flex-end;gap:10px;flex-wrap:wrap;
-  }
-  .chan-link{
-    display:inline-flex;align-items:center;gap:5px;
-    color:var(--blue);font-size:.93rem;font-weight:700;min-height:44px;
-  }
-  .chan-link svg{width:13px;height:13px}
-  .chan-link:hover{color:var(--blue-deep)}
-
   /* ===== 잠자리 옛날이야기 오디오방 ===== */
   .night{
     background:linear-gradient(180deg,#F8F5EC 0%,#EFEBE0 100%);
@@ -634,6 +607,222 @@
     -webkit-touch-callout: default;
   }
 </style>
+<!-- 구조화 데이터 (JSON-LD) — 2026-12-21 -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://bluewave50.github.io/sinsilhansonamu/#website",
+      "url": "https://bluewave50.github.io/sinsilhansonamu/",
+      "name": "신실한 소나무",
+      "description": "처음 쓰는 AI와 부모님 돌봄, 집안 안전과 건강검진, 생활 속 복지를 어렵지 않은 말로 정리한 매거진",
+      "inLanguage": "ko-KR",
+      "publisher": {
+        "@id": "https://bluewave50.github.io/sinsilhansonamu/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://bluewave50.github.io/sinsilhansonamu/#organization",
+      "name": "신실한 소나무",
+      "url": "https://bluewave50.github.io/sinsilhansonamu/",
+      "description": "쉬운 AI·일상·돌봄 매거진"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://bluewave50.github.io/sinsilhansonamu/#article-ask-chatbot",
+      "headline": "챗봇에게 말 거는 법 — 세 문장이면 됩니다",
+      "description": "짧은 질문에는 짧고 뻔한 답이 돌아옵니다. 사람에게 부탁할 때처럼 세 가지만 붙이면 답이 달라집니다.",
+      "abstract": "짧은 질문에는 짧고 뻔한 답이 돌아옵니다. 사람에게 부탁할 때처럼 세 가지만 붙이면 답이 달라집니다.",
+      "datePublished": "2026-12-17",
+      "dateModified": "2026-12-17",
+      "inLanguage": "ko-KR",
+      "articleSection": "쉬운 AI",
+      "genre": "생활 정보",
+      "keywords": [
+        "챗봇",
+        "AI 질문법",
+        "세 문장",
+        "질문 잘하는 법",
+        "쉬운 AI"
+      ],
+      "author": {
+        "@type": "Organization",
+        "name": "신실한 소나무",
+        "url": "https://bluewave50.github.io/sinsilhansonamu/"
+      },
+      "publisher": {
+        "@id": "https://bluewave50.github.io/sinsilhansonamu/#organization"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://bluewave50.github.io/sinsilhansonamu/"
+      },
+      "isAccessibleForFree": true
+    },
+    {
+      "@type": "Article",
+      "@id": "https://bluewave50.github.io/sinsilhansonamu/#article-ai-safety",
+      "headline": "AI에게 맡겨도 되는 일, 맡기면 안 되는 일",
+      "description": "AI는 초안을 빨리 만드는 도구입니다. 잘하는 일과 조심할 일을 나눠 두면 편하게 쓸 수 있습니다.",
+      "abstract": "AI는 초안을 빨리 만드는 도구입니다. 잘하는 일과 조심할 일을 나눠 두면 편하게 쓸 수 있습니다.",
+      "datePublished": "2026-12-17",
+      "dateModified": "2026-12-17",
+      "inLanguage": "ko-KR",
+      "articleSection": "쉬운 AI",
+      "genre": "생활 정보",
+      "keywords": [
+        "AI 안전",
+        "개인정보",
+        "AI 활용",
+        "확인 습관"
+      ],
+      "author": {
+        "@type": "Organization",
+        "name": "신실한 소나무",
+        "url": "https://bluewave50.github.io/sinsilhansonamu/"
+      },
+      "publisher": {
+        "@id": "https://bluewave50.github.io/sinsilhansonamu/#organization"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://bluewave50.github.io/sinsilhansonamu/"
+      },
+      "isAccessibleForFree": true
+    },
+    {
+      "@type": "Article",
+      "@id": "https://bluewave50.github.io/sinsilhansonamu/#article-hospital-together",
+      "headline": "부모님 병원 동행 — 가방에 넣을 것과 적어 올 것",
+      "description": "동행은 시간이 아니라 준비의 일입니다. 전날 가방을 미리 싸 두면 대기실에서 서류를 찾지 않아도 됩니다.",
+      "abstract": "동행은 시간이 아니라 준비의 일입니다. 전날 가방을 미리 싸 두면 대기실에서 서류를 찾지 않아도 됩니다.",
+      "datePublished": "2026-12-17",
+      "dateModified": "2026-12-17",
+      "inLanguage": "ko-KR",
+      "articleSection": "일상·돌봄",
+      "genre": "생활 정보",
+      "keywords": [
+        "부모님 병원 동행",
+        "복약 목록",
+        "진료 질문",
+        "병원 준비물"
+      ],
+      "author": {
+        "@type": "Organization",
+        "name": "신실한 소나무",
+        "url": "https://bluewave50.github.io/sinsilhansonamu/"
+      },
+      "publisher": {
+        "@id": "https://bluewave50.github.io/sinsilhansonamu/#organization"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://bluewave50.github.io/sinsilhansonamu/"
+      },
+      "isAccessibleForFree": true
+    },
+    {
+      "@type": "Article",
+      "@id": "https://bluewave50.github.io/sinsilhansonamu/#article-home-safety",
+      "headline": "집안 안전 점검 — 오늘 10분이면 되는 다섯 곳",
+      "description": "낙상은 대부분 집 안에서 일어납니다. 큰 공사를 하지 않아도 작은 것 몇 개를 바꾸는 것만으로 위험이 줄어듭니다.",
+      "abstract": "낙상은 대부분 집 안에서 일어납니다. 큰 공사를 하지 않아도 작은 것 몇 개를 바꾸는 것만으로 위험이 줄어듭니다.",
+      "datePublished": "2026-12-17",
+      "dateModified": "2026-12-17",
+      "inLanguage": "ko-KR",
+      "articleSection": "일상·돌봄",
+      "genre": "생활 정보",
+      "keywords": [
+        "집안 안전 점검",
+        "낙상 예방",
+        "욕실 안전",
+        "문턱",
+        "조명"
+      ],
+      "author": {
+        "@type": "Organization",
+        "name": "신실한 소나무",
+        "url": "https://bluewave50.github.io/sinsilhansonamu/"
+      },
+      "publisher": {
+        "@id": "https://bluewave50.github.io/sinsilhansonamu/#organization"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://bluewave50.github.io/sinsilhansonamu/"
+      },
+      "isAccessibleForFree": true
+    },
+    {
+      "@type": "Article",
+      "@id": "https://bluewave50.github.io/sinsilhansonamu/#article-benefit-search",
+      "headline": "내가 받을 수 있는 혜택, 정부24에서 찾는 순서",
+      "description": "혜택은 알려 주지 않으면 지나갑니다. 신청해야 받는 것이 대부분이고, 기간이 지나면 그해에는 받을 수 없습니다.",
+      "abstract": "혜택은 알려 주지 않으면 지나갑니다. 신청해야 받는 것이 대부분이고, 기간이 지나면 그해에는 받을 수 없습니다.",
+      "datePublished": "2026-12-17",
+      "dateModified": "2026-12-17",
+      "inLanguage": "ko-KR",
+      "articleSection": "복지·혜택",
+      "genre": "생활 정보",
+      "keywords": [
+        "정부24",
+        "복지로",
+        "혜택알리미",
+        "복지멤버십",
+        "주민센터"
+      ],
+      "author": {
+        "@type": "Organization",
+        "name": "신실한 소나무",
+        "url": "https://bluewave50.github.io/sinsilhansonamu/"
+      },
+      "publisher": {
+        "@id": "https://bluewave50.github.io/sinsilhansonamu/#organization"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://bluewave50.github.io/sinsilhansonamu/"
+      },
+      "isAccessibleForFree": true
+    },
+    {
+      "@type": "Article",
+      "@id": "https://bluewave50.github.io/sinsilhansonamu/#article-checkup-calendar",
+      "headline": "건강검진과 예방접종, 12월에 달력에 적어 두기",
+      "description": "건강검진은 해가 바뀌면 대상이 달라집니다. 12월에 미리 확인해 두면 1월에 예약이 밀리는 일을 피할 수 있습니다.",
+      "abstract": "건강검진은 해가 바뀌면 대상이 달라집니다. 12월에 미리 확인해 두면 1월에 예약이 밀리는 일을 피할 수 있습니다.",
+      "datePublished": "2026-12-17",
+      "dateModified": "2026-12-17",
+      "inLanguage": "ko-KR",
+      "articleSection": "복지·혜택",
+      "genre": "생활 정보",
+      "keywords": [
+        "건강검진",
+        "예방접종",
+        "독감",
+        "폐렴구균",
+        "검진 대상"
+      ],
+      "author": {
+        "@type": "Organization",
+        "name": "신실한 소나무",
+        "url": "https://bluewave50.github.io/sinsilhansonamu/"
+      },
+      "publisher": {
+        "@id": "https://bluewave50.github.io/sinsilhansonamu/#organization"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://bluewave50.github.io/sinsilhansonamu/"
+      },
+      "isAccessibleForFree": true
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <a class="skip" href="#posts">글로 바로 가기</a>
@@ -653,7 +842,6 @@
     </a>
     <nav class="mnav" aria-label="매거진 메뉴">
       <a href="#posts">이번 호 글</a>
-      <a href="#channels">채널</a>
       <a href="#about">매거진 소개</a>
     </nav>
   </div>
@@ -888,54 +1076,6 @@
     </div>
   </section>
 
-  <!-- ===== 채널 ===== -->
-  <section class="block" id="channels">
-    <div class="wrap">
-      <div class="sec-head">
-        <p class="sec-kicker">채널 안내</p>
-        <h2 class="sec-title">신실한 소나무를 만나는 곳</h2>
-        <p class="sec-lead">
-          영상으로 짧게, 글로 천천히. 유튜브와 티스토리에서도 만나실 수 있습니다.
-        </p>
-      </div>
-      <div class="chan-grid">
-        <article class="chan">
-          <div class="chan-top">
-            <div class="chan-ico" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none"><rect x="2.5" y="5.5" width="19" height="13" rx="4" stroke="currentColor" stroke-width="1.7"/><path d="M10.4 9.4l4.8 2.6-4.8 2.6V9.4z" fill="currentColor"/></svg>
-            </div>
-            <div>
-              <h3>유튜브</h3>
-            </div>
-          </div>
-          <p class="about">1분 남짓한 영상으로 글의 요점만 짚어 드립니다.</p>
-          <div class="chan-foot">
-            <a class="chan-link" href="https://www.youtube.com/@신실한소나무" target="_blank" rel="noopener noreferrer">채널 보기
-              <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5l7-7M6 4.5h5.5V10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </a>
-          </div>
-        </article>
-
-        <article class="chan">
-          <div class="chan-top">
-            <div class="chan-ico" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none"><path d="M4 6.8A2.8 2.8 0 016.8 4h10.4A2.8 2.8 0 0120 6.8v10.4A2.8 2.8 0 0117.2 20H6.8A2.8 2.8 0 014 17.2V6.8Z" stroke="currentColor" stroke-width="1.7"/><path d="M7.5 9.5v5M12 8.5v7M16.5 11v3.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
-            </div>
-            <div>
-              <h3>티스토리</h3>
-            </div>
-          </div>
-          <p class="about">티스토리에도 글을 차례로 올립니다.</p>
-          <div class="chan-foot">
-            <a class="chan-link" href="https://sinsilhansonamu.tistory.com/" target="_blank" rel="noopener noreferrer">블로그 보기
-              <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5l7-7M6 4.5h5.5V10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </a>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
 </main>
 
 <footer>
@@ -963,7 +1103,6 @@
       <nav class="foot-nav" aria-label="바닥글 메뉴">
         <a href="#posts">이번 호 글</a>
         <a href="#about">매거진 소개</a>
-        <a href="#channels">채널 안내</a>
         <a href="#top">맨 위로</a>
       </nav>
     </div>
